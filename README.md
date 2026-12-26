@@ -4,7 +4,9 @@ A fast-paced 2D arcade space shooter built with vanilla **HTML5 Canvas**, **Web 
 
 ## Gameplay Demo
 
-<!-- Edit this README on GitHub and drag-and-drop your gameplay MP4 video right here -->
+[![Gameplay Demo](./assets/gameplay_preview.gif)](./assets/videos/gameplay_demo.mp4)
+
+*Click the preview above to view or download the full HD gameplay video with audio.*
 
 ## Features
 
