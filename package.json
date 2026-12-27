@@ -19,14 +19,15 @@
   "build": {
     "appId": "com.salehros.rickandmortygalacticwar",
     "productName": "Rick-and-Morty-Galactic-War",
+    "asar": false,
     "directories": {
       "output": "dist"
     },
     "files": [
       "**/*",
-      "!assets/videos/**",
       "!.git/**",
-      "!dist/**"
+      "!dist/**",
+      "!assets/videos/gameplay_demo.mp4"
     ],
     "linux": {
       "target": [

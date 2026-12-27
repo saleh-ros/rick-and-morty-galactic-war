@@ -1,4 +1,6 @@
 const { app, BrowserWindow } = require('electron');
+app.commandLine.appendSwitch('no-sandbox');
+app.commandLine.appendSwitch('disable-gpu-sandbox');
 
 function createWindow() {
   const win = new BrowserWindow({
